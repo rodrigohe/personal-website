@@ -8,10 +8,10 @@ export default function Home() {
           Rodrigo He
         </h1>
         <p className="max-w-xl">
-        A new graduate of the BSEng program from the University of Victoria, brings a strong foundation in software engineering and hands-on experience in software development, data engineering, and business analysis...
+          A new graduate of the BSEng program from the University of Victoria, brings a strong foundation in software engineering and hands-on experience in software development, data engineering, and business analysis...
         </p>
         <p className="font-bold">
-          #OpentoWork
+          #OpenToWork
         </p>
 
         <div className="flex gap-4 flex-row self-center">
