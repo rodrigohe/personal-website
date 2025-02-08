@@ -12,29 +12,29 @@ export default function Page() {
         <div className="flex justify-between items-center mb-6">
           <h1 className="text-4xl font-bold">Rodrigo He</h1>
           <div className="text-right">
-            <div className="flex gap-4 items-center sm:flex-row">
-              <a href="mailto:contact@rodrigohe.ca">
-                <FontAwesomeIcon icon={faEnvelope} className="w-6" />
-              </a>
+            <div className="flex gap-4 items-center flex-row">
+              <Link
+                href="/"
+              >
+                <FontAwesomeIcon icon={faGlobe} size="xl" />
+              </Link>
               <a
                 href="https://www.linkedin.com/in/rodrigo-he/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <FontAwesomeIcon icon={faLinkedin} className="w-6" />
+                <FontAwesomeIcon icon={faLinkedin} size="xl" />
+              </a>
+              <a href="mailto:contact@rodrigohe.ca">
+                <FontAwesomeIcon icon={faEnvelope} size="xl" />
               </a>
               <a
                 href="https://github.com/rodrigohe"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <FontAwesomeIcon icon={faGithub} className="w-6" />
+                <FontAwesomeIcon icon={faGithub} size="xl" />
               </a>
-              <Link
-                href="/"
-              >
-                <FontAwesomeIcon icon={faGlobe} className="w-6" />
-              </Link>
             </div>
           </div>
         </div>
