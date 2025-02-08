@@ -72,7 +72,9 @@ jobs:
           # You may remove this line if you want to manage the configuration yourself.
           static_site_generator: next
       - name: Build with Next.js
-        run: ${{ steps.detect-package-manager.outputs.runner }} next build
+        run: pnpm next build
+      - name: Static HTML export with Next.js
+        run: pnpm next export
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
