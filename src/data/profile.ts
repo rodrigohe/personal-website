@@ -39,7 +39,7 @@ export const profile = {
   tagline: "Software Engineer at BCI · Victoria, BC",
   bio: [
     "Software engineer at BCI building AI-powered internal tools for private markets investment teams.",
-    "I work across the full stack — React, Next.js, Python, and Azure — with a focus on LLM integrations, custom MCP tooling, and internal productivity workflows.",
+    "I work across the full stack — Next.js, FastAPI, Python, Azure, and Terraform — focusing on LLM integrations, MCP servers, and internal productivity tooling.",
   ],
   socials: {
     github: "https://github.com/rodrigohe",
@@ -58,23 +58,23 @@ export const profile = {
           title: "Software Engineer I",
           period: "Jan 2026 – Present",
           summary:
-            "Building AI-powered internal tools for private markets investment teams using Next.js, Python, and Azure.",
+            "Building AI-powered full-stack applications and Azure infrastructure (Next.js, FastAPI, PostgreSQL, Terraform) for private markets teams.",
           bullets: [
-            "Design and ship full-stack internal applications integrating LLMs into private markets research and investment workflows using Next.js, Python, and Azure.",
-            "Collaborate closely with investment teams to translate complex analytical workflows into fast, reliable internal productivity tools.",
+            "Integrate LLMs and market data APIs into full-stack internal applications using Next.js, FastAPI, Azure, and PostgreSQL, refining output quality with prompt evaluation.",
+            "Provision and manage multi-environment Azure infrastructure with Terraform to ensure consistent deployments.",
           ],
-          tags: ["Next.js", "React", "Python", "Azure", "LLMs"],
+          tags: ["Next.js", "FastAPI", "Python", "Azure", "Terraform", "PostgreSQL"],
         },
         {
           title: "Software Engineer",
           period: "Sep 2025 – Dec 2025",
           summary:
-            "Built custom MCP servers and LLM-integrated full-stack applications; won the company-wide hackathon.",
+            "Engineered Azure-hosted MCP servers and LLM-integrated internal tooling; won the company-wide hackathon.",
           bullets: [
-            "Engineered custom Model Context Protocol (MCP) servers and LLM-integrated full-stack applications for internal engineering and investment workflows.",
-            "Won the company-wide hackathon with an AI-assisted internal workflow prototype.",
+            "Engineered Azure-hosted MCP servers (FastMCP) enabling LLM integrations across internal workflows.",
+            "Won the company-wide hackathon with a multi-model AI review prototype.",
           ],
-          tags: ["MCP", "TypeScript", "Python", "LLMs"],
+          tags: ["FastMCP", "TypeScript", "Python", "Azure", "LLMs"],
         },
       ],
     },
@@ -88,11 +88,10 @@ export const profile = {
           title: "ETL Developer (Co-op)",
           period: "May 2023 – Dec 2023",
           summary:
-            "Built and optimized MS SQL Server / SSIS pipelines, reducing daily ETL runtime by 28% (2.5 hours).",
+            "Built SQL Server / SSIS pipelines, cut daily ETL runtime by 28% (2.5 hours), and automated 30+ daily analytics reports.",
           bullets: [
-            "Engineered and deployed ETL pipelines for new data sources using MS SQL Server, SSIS, and T-SQL stored procedures and views.",
-            "Optimized daily ETL completion by 28% (2.5 hours) by restructuring job execution order through dependency analysis.",
-            "Built Python and PowerShell automation scripts to streamline recurring workflows for the Analytics team.",
+            "Engineered SQL Server / SSIS pipelines and 10+ T-SQL procedures, cutting daily ETL runtime by 28% (2.5 hours) via dependency restructuring.",
+            "Built Python and PowerShell automation scripts eliminating daily manual refreshes across 30+ analytics reports.",
           ],
           tags: ["SQL Server", "SSIS", "T-SQL", "Python", "PowerShell"],
         },
@@ -109,12 +108,12 @@ export const profile = {
           title: "Technical Business Analyst (Co-op)",
           period: "Sep 2022 – Apr 2023",
           summary:
-            "Delivered features and fixes on the private equity valuations and transactions platform on Appian.",
+            "Shipped 40+ enhancements and fixes on private equity valuation applications built on Appian.",
           bullets: [
-            "Delivered feature enhancements and bug fixes for private equity valuation and transaction applications built on Appian.",
-            "Partnered with cross-functional stakeholders to gather technical requirements, author support documentation, and manage Agile user stories.",
+            "Delivered 40+ features, bug fixes, and HTML/CSS PDF export templates for financial valuation applications on Appian.",
+            "Partnered with cross-functional stakeholders on requirements, Confluence documentation, and Agile delivery.",
           ],
-          tags: ["Appian", "Agile", "Jira"],
+          tags: ["Appian", "HTML / CSS", "Agile"],
         },
       ],
     },
@@ -126,7 +125,7 @@ export const profile = {
       location: "Victoria, BC",
       period: "2018 – 2024",
       coursework:
-        "Data Structures & Algorithms, Artificial Intelligence, Database Systems, Data Mining, Systems for Massive Datasets, Security Engineering, Software Testing",
+        "Data Mining, Machine Learning, Artificial Intelligence, Database Systems, Software Architecture",
     },
   ],
   /**
@@ -142,8 +141,7 @@ export const profile = {
         "Full-stack campus marketplace for UVic students with ELK search and a Neo4J recommendation engine.",
       stack: ["FastAPI", "Elasticsearch", "Neo4J", "Kafka", "Docker"],
       bullets: [
-        "Built a full-stack student marketplace featuring ELK-powered search and a Neo4J recommendation engine based on browsing history and proximity.",
-        "Containerized backend services with Docker across MongoDB, PostgreSQL, and Kafka.",
+        "Built a full-stack student marketplace featuring ELK-powered search and a Neo4J recommendation engine containerized with Docker.",
       ],
     },
     {
@@ -153,36 +151,36 @@ export const profile = {
         "End-to-end encrypted command-line messaging client implementing Signal's X3DH handshake and AES-GCM.",
       stack: ["Python", "X3DH", "AES-GCM"],
       bullets: [
-        "Implemented Signal's Extended Triple Diffie-Hellman (X3DH) key agreement and AES-GCM encryption with perfect forward secrecy in Python.",
+        "Implemented Signal's X3DH key agreement and AES-GCM encryption with perfect forward secrecy in Python.",
       ],
     },
     {
-      name: "MisterED",
+      name: "ED Manager",
       url: "https://github.com/uvic-teach/project-m1-team1",
       summary:
-        "Microservice-based mock emergency department waitlist platform deployed with Docker and Azure.",
-      stack: ["Flask", "React", "MS SQL", "Docker", "Azure"],
+        "Microservice-based mock emergency department waitlist and triage platform deployed with Docker and Azure.",
+      stack: ["Flask", "React", "Docker", "Azure"],
       bullets: [
-        "Developed a containerized microservice application with Flask, React, and Azure SQL Database to manage mock emergency department waitlists.",
+        "Built a containerized microservice platform with Flask, React, and Azure SQL Database for mock emergency department waitlists.",
       ],
     },
   ] satisfies Project[],
   skills: [
     {
       label: "Languages",
-      items: ["TypeScript", "JavaScript", "Python", "SQL", "Java", "C", "HTML / CSS"],
+      items: ["Python", "TypeScript", "JavaScript", "SQL (T-SQL, PostgreSQL)", "Java", "C", "PowerShell"],
     },
     {
       label: "Frameworks & AI",
-      items: ["Next.js", "React", "FastAPI", "Flask", "LLM Integrations", "MCP", "Tailwind CSS"],
+      items: ["Next.js", "React", "FastAPI", "Flask", "FastMCP", "Tailwind CSS", "scikit-learn"],
     },
     {
-      label: "Cloud & Data",
-      items: ["Azure", "Docker", "PostgreSQL", "MS SQL Server", "SSIS", "Elasticsearch", "MongoDB", "Neo4J"],
+      label: "Cloud & Infra",
+      items: ["Azure", "Terraform", "Docker", "GitHub Actions", "Azure DevOps"],
     },
     {
-      label: "Tools",
-      items: ["Git", "Linux", "Pytest", "Jira", "Confluence", "Appian"],
+      label: "Data",
+      items: ["PostgreSQL", "MS SQL Server", "SSIS", "Elasticsearch", "MongoDB", "Neo4J", "Kafka"],
     },
   ] satisfies SkillGroup[],
 };
