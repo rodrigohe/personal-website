@@ -66,7 +66,7 @@ export const profile = {
           tags: ["Next.js", "FastAPI", "Python", "Azure", "Terraform", "PostgreSQL"],
         },
         {
-          title: "Software Engineer",
+          title: "Software Engineering Intern",
           period: "Sep 2025 – Dec 2025",
           summary:
             "Engineered Azure-hosted MCP servers and LLM-integrated internal tooling; won the company-wide hackathon.",
